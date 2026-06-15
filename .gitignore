@@ -1,0 +1,25 @@
+# ===== Modelos entrenados y datos pesados (NO se suben a GitHub) =====
+*.pkl
+*.csv
+*.xlsx
+datos/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ===== Entornos virtuales =====
+venv/
+.venv/
+env/
+
+# ===== Configuración de editores =====
+.vscode/
+.idea/
+*.swp
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
