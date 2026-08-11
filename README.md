@@ -9,10 +9,10 @@ datos → entrenamiento → evaluación → puesta en producción con una API.
 
 ## Qué hace
 
-- **`entrenar.py`** — carga los datos, entrena un modelo (Random Forest),
-  evalúa su precisión y lo guarda en disco.
-- **`api.py`** — expone el modelo entrenado con una API web: le envías las
-  características de una provincia y te devuelve la tasa de paro estimada.
+* **`entrenar.py`** — carga los datos, entrena un modelo (Random Forest),
+evalúa su precisión y lo guarda en disco.
+* **`api.py`** — expone el modelo entrenado con una API web: le envías las
+características de una provincia y te devuelve la tasa de paro estimada.
 
 ## Cómo usarlo
 
@@ -22,7 +22,7 @@ Instala las dependencias:
 pip install scikit-learn pandas joblib fastapi uvicorn
 ```
 
-Entrena el modelo (crea el archivo `modelo_paro.pkl`):
+Entrena el modelo (crea el archivo `modelo\\\_paro.pkl`):
 
 ```bash
 python entrenar.py
@@ -46,7 +46,7 @@ la EPA, renta del Atlas de Distribución de Renta, nivel de formación) y
 sustituye el bloque de datos en `entrenar.py` por:
 
 ```python
-datos = pd.read_csv("datos_ine.csv")
+datos = pd.read\\\_csv("datos\\\_ine.csv")
 ```
 
 ## Limitaciones
@@ -59,3 +59,8 @@ no predecir el futuro con certeza.
 ## Licencia
 
 Uso libre con fines educativos.
+
+
+
+Proyecto en desarrollo por Carles Barberá.
+
